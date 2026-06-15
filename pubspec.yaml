@@ -1,0 +1,69 @@
+name: tayai
+description: TayAI - Ultra-Premium AI Assistant
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.4.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_localizations:
+    sdk: flutter
+
+  # State management
+  provider: ^6.1.2
+
+  # Navigation
+  go_router: ^17.3.0
+
+  # Networking
+  http: ^1.2.1
+
+  # Storage
+  shared_preferences: ^2.5.5
+
+  # Fonts
+  google_fonts: ^6.2.1
+
+  # Images
+  cached_network_image: ^3.4.1
+
+  # Icons
+  flutter_svg: ^2.0.10
+
+  # Internationalization
+  intl: ^0.20.2
+  flutter_riverpod: ^2.5.1
+  riverpod_annotation: ^2.3.5
+  dio: ^5.9.2
+  flutter_stripe: ^13.0.0
+  flutter_stripe_web: ^8.0.0
+  url_launcher: ^6.3.2
+  firebase_core: ^3.1.0
+  firebase_auth: ^5.1.0
+  country_picker: ^2.0.28
+  image_picker: ^1.1.2
+  permission_handler: ^11.3.0
+  flutter_tts: ^3.8.3
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
+  flutter_launcher_icons: ^0.13.1
+
+flutter_launcher_icons:
+  android: true
+  ios: true
+  image_path: "assets/images/launcher_icon.png"
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/images/
+    - assets/icons/
+
+  # Fonts are loaded via google_fonts package — no local TTF files needed
